@@ -1,0 +1,57 @@
+# Backend - Python
+optibelleza-backend/.venv/
+optibelleza-backend/venv/
+optibelleza-backend/__pycache__/
+optibelleza-backend/*.pyc
+optibelleza-backend/*.pyo
+optibelleza-backend/*.pyd
+optibelleza-backend/.Python
+optibelleza-backend/build/
+optibelleza-backend/develop-eggs/
+optibelleza-backend/dist/
+optibelleza-backend/downloads/
+optibelleza-backend/eggs/
+optibelleza-backend/.eggs/
+optibelleza-backend/lib/
+optibelleza-backend/lib64/
+optibelleza-backend/parts/
+optibelleza-backend/sdist/
+optibelleza-backend/var/
+optibelleza-backend/wheels/
+optibelleza-backend/*.egg-info/
+optibelleza-backend/.installed.cfg
+optibelleza-backend/*.egg
+optibelleza-backend/.env
+optibelleza-backend/.env.local
+optibelleza-backend/test2.db
+optibelleza-backend/*.db
+
+# Frontend - Node
+optibelleza-frontend/node_modules/
+optibelleza-frontend/dist/
+optibelleza-frontend/build/
+optibelleza-frontend/.env
+optibelleza-frontend/.env.local
+optibelleza-frontend/.env.*.local
+optibelleza-frontend/npm-debug.log*
+optibelleza-frontend/yarn-debug.log*
+optibelleza-frontend/yarn-error.log*
+optibelleza-frontend/.pnp
+optibelleza-frontend/.pnp.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+*.log
+.env
+.env.local
